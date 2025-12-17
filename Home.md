@@ -8,7 +8,7 @@ If you want the “what exactly is implemented right now?” checklist, start he
 - [features_en.md (EN)](../../features_en.md)
 
 > Organizational note (very important): to make development easier and code navigation faster **for everyone worldwide**, all comments in this repository are written in **Polish**.  
-> Yes — obviously that makes it easier for literally every person on Earth. (We are 100% trolling here.)
+> Yes — obviously that makes it easier for literally every person on Earth.
 
 ---
 
